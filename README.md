@@ -21,7 +21,7 @@ Een lokale Markdown-werkplek met opgemaakte editor, bestandsbeheer en Focus. Roo
 
 Houd de HTML, scripts, stijlbestanden en de map `vendor` bij elkaar. Je hoeft niets te installeren of te starten. De projectkeuze volgt de geopende mappen en hun directe submappen. De zijbalk toont je eigen mapnamen, zonder voorgeschreven werkwijze.
 
-**Begin met [START HIER.txt](START%20HIER.txt).** Dit is de zelfstandige offline versie, zonder AI-schrijfpartner.
+**Begin met [lees-dit-eerst.txt](lees-dit-eerst.txt).** Dit is de zelfstandige offline versie, zonder AI-schrijfpartner.
 
 ## Meegeleverde demo
 
@@ -74,7 +74,7 @@ Bij de eerste opening toont Schrijftafel automatisch `00 - Begin hier.md` (of `B
 
 De meegeleverde Begin hier-uitleg verschijnt al bij het openen van `▶ Begin hier.html`, zonder maptoestemming. Na het koppelen van een werkmap hervat Schrijftafel je document. Bij wijzigingen aan de meegeleverde uitleg werkt `node Onderdelen/scripts/embed-introduction.cjs` de ingebouwde versie bij.
 
-De ZIP bevat slechts drie ingangen: **▶ Begin hier.html**, **Schrijftafel** en **Onderdelen**. Laat deze bij elkaar staan. Ondersteunende bestanden, waaronder AGENTS.md, zitten in Onderdelen/Documentatie. De sortering in Finder of Verkenner blijft afhankelijk van je instellingen.
+De ZIP bevat vier ingangen: **lees-dit-eerst.txt**, **▶ Begin hier.html**, **Schrijftafel** en **Onderdelen**. Laat deze bij elkaar staan. Ondersteunende bestanden, waaronder AGENTS.md, zitten in Onderdelen/Documentatie. De sortering in Finder of Verkenner blijft afhankelijk van je instellingen.
 
 ## Maak het van jezelf
 

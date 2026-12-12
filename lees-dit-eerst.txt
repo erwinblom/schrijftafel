@@ -1,0 +1,46 @@
+SCHRIJFTAFEL — LEES DIT EERST
+
+Schrijftafel is een rustige plek voor je eigen Markdown-teksten en projectmappen.
+Je werkt rechtstreeks met bestanden op je computer. Geen account, installatie,
+AI-schrijfpartner of API-sleutel nodig.
+
+BEGINNEN
+1. Pak de hele ZIP uit op een vaste plek. Laat '▶ Begin hier.html', de mappen
+   'Schrijftafel' en 'Onderdelen' en dit bestand bij elkaar staan.
+2. Open '▶ Begin hier.html' in Google Chrome of Microsoft Edge op je computer.
+   Gebruik zo nodig rechtsklik (Mac: Control-klik) en 'Openen met'. Safari,
+   Firefox en telefoons ondersteunen de benodigde maptoegang niet volledig.
+3. Kies '+ Project toevoegen', selecteer de meegeleverde map 'Schrijftafel' en
+   geef toestemming voor maptoegang. Dit is oefenmateriaal dat je mag veranderen.
+4. Kies 'Schrijftafel — alles' en open '00 - Begin hier.md'. Kies 'Bewerken',
+   verander een zin en klik 'Opslaan'. Open het document opnieuw ter controle.
+5. Voeg daarna op dezelfde manier een eigen werkmap toe.
+
+SCHRIJVEN EN NAVIGEREN
+Je kunt werken in Markdown of de visuele opmaakstand. Gebruik 'Inhoud tonen' om
+via tussenkoppen door een lang document te springen. Met de focusstand verberg
+je zijpanelen. Zoeken helpt je teksten in je project terug te vinden.
+
+BEWAREN EN VEILIG WERKEN
+Je .md-bestanden staan in de werkmap die je hebt gekozen. Sla je wijzigingen op
+voordat je afsluit. Open later hetzelfde startbestand en dezelfde werkmap.
+Wijzig je een document ook in een ander programma, controleer dan welke versie
+je wilt bewaren: Schrijftafel hoort wijzigingen niet stilzwijgend te overschrijven.
+
+Bij bewaren maakt de tool herstelkopieën in '.werkbank-herstel' naast je document.
+Dat vervangt geen eigen back-up en is geen prullenmand. 'Verwijderen' verwijdert
+na bevestiging het bestand definitief, buiten de prullenmand van je computer.
+Er is geen automatische synchronisatie tussen computers.
+
+Lokale teksten en afbeeldingen werken offline. Externe afbeeldingen en YouTube
+hebben internet nodig wanneer je ze gebruikt of opent.
+
+AANPASSEN
+De leesbare HTML-, CSS- en JavaScript-bron staat in 'Onderdelen'. Er is geen
+bouwstap nodig. Werk in een kopie, met een aparte oefenwerkmap, en lees eerst
+'Onderdelen/Documentatie/AGENTS.md'. Laat een AI één wijziging tegelijk maken en
+controleer openen, bewerken, opslaan en heropenen. Behoud de MIT-licentie en de
+vermelding van Joost Plattels oorspronkelijke MarkdownBrowser.
+
+Meer uitleg: de ingebouwde Begin hier-tekst en
+https://github.com/erwinblom/schrijftafel
